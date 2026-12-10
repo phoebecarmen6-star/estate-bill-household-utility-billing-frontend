@@ -53,3 +53,5 @@ button:hover { background: var(--ink); color: var(--paper); }
 }
 .msg-ok { color: var(--stamp-ok); }
 .msg-error { color: var(--stamp-bad); }
+button { font: inherit; padding: 5px 14px; margin-right: 6px; background: transparent; color: var(--ink); border: 1px solid var(--ink); cursor: pointer; }
+button:hover { background: var(--ink); color: var(--paper); }
