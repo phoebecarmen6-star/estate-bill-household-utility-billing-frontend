@@ -1,111 +1,55 @@
 :root {
-  --text: #6b6375;
-  --text-h: #08060d;
-  --bg: #fff;
-  --border: #e5e4e7;
-  --code-bg: #f4f3ec;
-  --accent: #aa3bff;
-  --accent-bg: rgba(170, 59, 255, 0.1);
-  --accent-border: rgba(170, 59, 255, 0.5);
-  --social-bg: rgba(244, 243, 236, 0.5);
-  --shadow:
-    rgba(0, 0, 0, 0.1) 0 10px 15px -3px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
-
-  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
-  --mono: ui-monospace, Consolas, monospace;
-
-  font: 18px/145% var(--sans);
-  letter-spacing: 0.18px;
-  color-scheme: light dark;
-  color: var(--text);
-  background: var(--bg);
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-
-  @media (max-width: 1024px) {
-    font-size: 16px;
-  }
+  --desk: #e7dfc9;
+  --paper: #fbf7ea;
+  --ink: #1c2b4a;
+  --stamp-ok: #2f6b3a;
+  --stamp-bad: #a12a1f;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --text: #9ca3af;
-    --text-h: #f3f4f6;
-    --bg: #16171d;
-    --border: #2e303a;
-    --code-bg: #1f2028;
-    --accent: #c084fc;
-    --accent-bg: rgba(192, 132, 252, 0.15);
-    --accent-border: rgba(192, 132, 252, 0.5);
-    --social-bg: rgba(47, 48, 58, 0.5);
-    --shadow:
-      rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
-  }
-
-  #social .button-icon {
-    filter: invert(1) brightness(2);
-  }
-}
 
 body {
   margin: 0;
+  background: var(--desk);
+  color: var(--ink);
+  font-family: Georgia, 'Times New Roman', serif;
 }
 
-#root {
-  width: 1126px;
-  max-width: 100%;
-  margin: 0 auto;
-  text-align: center;
-  border-inline: 1px solid var(--border);
-  min-height: 100svh;
-  display: flex;
-  flex-direction: column;
-  box-sizing: border-box;
+.sheet {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 28px 32px;
+  background: var(--paper);
+  border: 1px solid var(--ink);
 }
 
-h1,
-h2 {
-  font-family: var(--heading);
-  font-weight: 500;
-  color: var(--text-h);
-}
+/* Letterhead */
+.kicker { margin: 0; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; }
+header h1 { margin: 4px 0 0; font-size: 40px; letter-spacing: 2px; text-transform: uppercase; }
+.sub { margin: 0 0 16px; font-style: italic; }
 
-h1 {
-  font-size: 56px;
-  letter-spacing: -1.68px;
-  margin: 32px 0;
-  @media (max-width: 1024px) {
-    font-size: 36px;
-    margin: 20px 0;
-  }
-}
-h2 {
-  font-size: 24px;
-  line-height: 118%;
-  letter-spacing: -0.24px;
-  margin: 0 0 8px;
-  @media (max-width: 1024px) {
-    font-size: 20px;
-  }
-}
-p {
-  margin: 0;
-}
+/* menu */
+nav { border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); padding: 8px 0; margin-bottom: 24px; } 
+nav a { color: var(--ink); text-decoration: none; margin-right: 22px; font-size: 15px; }
+nav a:hover { text-decoration: underline; }
+nav a.active { font-weight: bold; text-decoration: underline; text-decoration-style: double; } 
 
-code,
-.counter {
-  font-family: var(--mono);
-  display: inline-flex;
-  border-radius: 4px;
-  color: var(--text-h);
-}
+table { width: 100%; border-collapse: collapse; margin-top: 12px; font-family:"Courier New", monospace; font-size: 14px; }
+th { text-align: left; text-transform: uppercase; font-size: 12px; letter-spacing: 1px; border-bottom: 2px solid var(--ink); padding: 6px 8px; } 
+td { padding: 6px 8px; border-bottom: 1px dotted var(--ink); }
 
-code {
-  font-size: 15px;
-  line-height: 135%;
-  padding: 4px 8px;
-  background: var(--code-bg);
+input, select { font: inherit; padding: 5px 8px; margin: 0 8px 8px 0; background: transparent; border: 1px solid var(--ink); color: var(--ink); }
+button:hover { background: var(--ink); color: var(--paper); }
+
+.msg-ok, msg-error {
+  display: inline-block;
+  padding: 4px 12px;
+  margin: 8px 0;
+  border: 2px solid;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+  font-weight: bold;
+  transform: rotate(-1.5deg);
 }
+.msg-ok { color: var(--stamp-ok); }
+.msg-error { color: var(--stamp-bad); }
