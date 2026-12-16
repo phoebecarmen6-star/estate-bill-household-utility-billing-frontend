@@ -5,6 +5,7 @@ import NotFoundPage from "./pages/NotFoundPage.jsx";
 import UtilityTypePage from "./pages/UtilityTypePage.jsx";
 import BlockPage from "./pages/BlockPage.jsx";
 import HouseholdPage from "./pages/HouseholdPage.jsx";
+import MeterReaderPage from "./pages/MeterReaderPage.jsx";
 
 
 export default function App() {
@@ -15,6 +16,7 @@ export default function App() {
             <Route path="utility-types" element={<UtilityTypePage />} />
             <Route path="blocks" element={<BlockPage />} />
             <Route path="households" element={<HouseholdPage />} />
+            <Route path="meter-readers" element={<MeterReaderPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
