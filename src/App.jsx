@@ -4,6 +4,8 @@ import Homepage from "./pages/Homepage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
 import UtilityTypePage from "./pages/UtilityTypePage.jsx";
 import BlockPage from "./pages/BlockPage.jsx";
+import HouseholdPage from "./pages/HouseholdPage.jsx";
+
 
 export default function App() {
     return (
@@ -12,6 +14,7 @@ export default function App() {
             <Route index element={<Homepage />} />
             <Route path="utility-types" element={<UtilityTypePage />} />
             <Route path="blocks" element={<BlockPage />} />
+            <Route path="households" element={<HouseholdPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
