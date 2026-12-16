@@ -6,3 +6,4 @@ export const getHouseholdOfMeterReader = (meterReaderId) => api.get(`/households
 export const createHousehold = (data) => api.post("/households/save", data);
 export const updateHousehold = (id, data) => api.put(`/households/update/${id}`, data);
 export const deleteHousehold = (id) => api.delete(`/households/delete/${id}`);
+export const getHouseholdsOfMeterReader = (meterReaderId) => api.get(`/households/of-meter-reader/${meterReaderId}`);
