@@ -3,6 +3,7 @@ import Layout from "./components/Layout.jsx";
 import Homepage from "./pages/Homepage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
 import UtilityTypePage from "./pages/UtilityTypePage.jsx";
+import BlockPage from "./pages/BlockPage.jsx";
 
 export default function App() {
     return (
@@ -10,6 +11,7 @@ export default function App() {
           <Route path="/" element={<Layout />}>
             <Route index element={<Homepage />} />
             <Route path="utility-types" element={<UtilityTypePage />} />
+            <Route path="blocks" element={<BlockPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
         </Routes>
