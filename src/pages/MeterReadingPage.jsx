@@ -120,8 +120,8 @@ export default function MeterReadingPage() {
                                     </td>
                                     <td>{e.household.ownerFirstName}</td>
                                     <td>{e.meterReader.firstName}</td>
-                                    <td>{e.meterType}/</td>
-                                    <td>{e.unitsUsed}/</td>
+                                    <td>{e.meterType}</td>
+                                    <td>{e.unitsUsed}</td>
                                     <td style={{ color: statusColors[e.status], fontweight: "bold"}}> {e.status}
                                         </td>
                                         <td>

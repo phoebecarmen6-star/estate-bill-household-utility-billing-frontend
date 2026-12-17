@@ -8,9 +8,10 @@ import HouseholdPage from "./pages/HouseholdPage.jsx";
 import MeterReaderPage from "./pages/MeterReaderPage.jsx";
 import MeterReaderDetailPage from "./pages/MeterReaderDetailPage.jsx";
 import MeterReadingPage from "./pages/MeterReadingPage.jsx";
-import MeterReaderFormPage from "./pages/MeterReaderFormPage.jsx";
-import HouseholdHistoryPage from "./pages/HouseholdHistoryPage.jsx";
-import MeterReadingDetailPage from "./pages/MeterReaderDetailPage.jsx";
+import MeterReadingFormPage from "./pages/MeterReadingFormPage.jsx";
+
+import MeterReadingDetailPage from "./pages/MeterReadingDetailPage.jsx";
+
 export default function App() {
     return (
         <Routes>
@@ -22,6 +23,7 @@ export default function App() {
             <Route path="meter-readers" element={<MeterReaderPage />} />
             <Route path="meter-readers/:id" element={<MeterReaderDetailPage />} />
             <Route path="meter-readings" element={<MeterReadingPage />} />
+            <Route path="meter-readings/new" element={<MeterReadingFormPage />} />
             <Route path="*" element={<NotFoundPage />} />
 
           </Route>
