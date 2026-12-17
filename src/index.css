@@ -1,9 +1,12 @@
 :root {
-  --desk: #e7dfc9;
-  --paper: #fbf7ea;
-  --ink: #1c2b4a;
-  --stamp-ok: #2f6b3a;
-  --stamp-bad: #a12a1f;
+  --desk: #f3f4f2;
+  --paper: #ffffff;
+  --ink: #242826;
+  --stamp-ok: #5f7a66;
+  --stamp-bad: #9c5a52;
+  --side: #2f3532;
+  --accent: #5f7a66;
+  --head: #dfe5df;
 }
 
 
@@ -11,7 +14,7 @@ body {
   margin: 0;
   background: var(--desk);
   color: var(--ink);
-  font-family: Georgia, 'Times New Roman', serif;
+  font-family: Segoe UI, 'Arial', serif;
 }
 
 .sheet {
@@ -33,14 +36,14 @@ nav a { color: var(--ink); text-decoration: none; margin-right: 22px; font-size:
 nav a:hover { text-decoration: underline; }
 nav a.active { font-weight: bold; text-decoration: underline; text-decoration-style: double; } 
 
-table { width: 100%; border-collapse: collapse; margin-top: 12px; font-family:"Courier New", monospace; font-size: 14px; }
-th { text-align: left; text-transform: uppercase; font-size: 12px; letter-spacing: 1px; border-bottom: 2px solid var(--ink); padding: 6px 8px; } 
+table { width: 100%; border-collapse: collapse; margin-top: 12px; font-family:"inherit", monospace; font-size: 14px; }
+th { text-align: left; text-transform: uppercase; font-size: 12px; letter-spacing: 1px; border-bottom: 2px solid var(--ink); padding: 6px 8px; background: var(--head); } 
 td { padding: 6px 8px; border-bottom: 1px dotted var(--ink); }
 
 input, select { font: inherit; padding: 5px 8px; margin: 0 8px 8px 0; background: transparent; border: 1px solid var(--ink); color: var(--ink); }
 button:hover { background: var(--ink); color: var(--paper); }
 
-.msg-ok, msg-error {
+.msg-ok, .msg-error {
   display: inline-block;
   padding: 4px 12px;
   margin: 8px 0;
@@ -55,3 +58,21 @@ button:hover { background: var(--ink); color: var(--paper); }
 .msg-error { color: var(--stamp-bad); }
 button { font: inherit; padding: 5px 14px; margin-right: 6px; background: transparent; color: var(--ink); border: 1px solid var(--ink); cursor: pointer; }
 button:hover { background: var(--ink); color: var(--paper); }
+
+/* sidebar layout */
+.sheet { display: grid; grid-template-columns: 230px 1fr; grid-template-rows: auto 1fr; max-width: 1150px; padding: 0; border: none; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 12px rgba(0,0,0,0.12); }
+header { grid-column: 1; grid-row: 1; background: var(--side); color: #fff; padding: 24px 20px 8px; }
+header h1 { font-size: 26px; }
+nav { grid-column: 1; grid-row: 2; background: var(--side); border: none; margin: 0; padding: 8px 0 24px; }
+nav a { display: block; color: #d5dbd6; margin: 0; padding: 11px 20px; }
+nav a:hover { background: #3b423e; text-decoration: none; }
+nav a.active { background: var(--accent); color: #fff; font-weight: bold; text-decoration: none; }
+main { grid-column: 2; grid-row: 1 / span 2; padding: 28px 32px; }
+
+/* buttons and inputs */
+button { background: var(--accent); color: #fff; border: none; border-radius: 5px; padding: 6px 14px; }
+button:hover { background: #4d654f; color: #fff; }
+td button:last-of-type { background: var(--stamp-bad); }
+td button:last-of-type:hover { background: #834a43; }
+input, select { border: 1px solid #b9c2bb; border-radius: 5px; padding: 6px 10px; }
+tr:hover td { background: #f3f6f3; }
