@@ -189,6 +189,7 @@ export default function HouseholdPage() {
                                         <td>
                                         <button onClick={() => handleEdit(household)}>Edit</button>
                                         <button onClick={() => handleDelete(household.id)}>Delete</button>
+                                        <Link to={"/households/" + household.unitCode + "/bill-payments"}>History</Link>
                                     </td>
                                 
                             </tr>
